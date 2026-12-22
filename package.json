@@ -1,0 +1,12 @@
+{
+  "name": "waltergg-puppeteer",
+  "version": "1.0.0",
+  "description": "Script Puppeteer para walter.gg",
+  "main": "index.js",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "puppeteer": "^22.0.0"
+  }
+}
